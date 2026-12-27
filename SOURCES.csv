@@ -134,4 +134,4 @@ starter/rules.js,南站 · 浮台邮差，AI 辅助,独立程序与场景实现,
 tests/cases.js,南站 · 浮台邮差，AI 辅助,独立程序与场景实现,1.0,SOURCES.md 含训练、评测与改写,194c7955ba1e6141823c762191bff427a6167affccfd74ae90f9604f2d00b46e
 tests/index.html,南站 · 浮台邮差，AI 辅助,独立程序与场景实现,1.0,SOURCES.md 含训练、评测与改写,5355820a624252f91703272513bfef989a5745824926eb31a47433537bbddee2
 tests/suite.js,南站 · 浮台邮差，AI 辅助,独立程序与场景实现,1.0,SOURCES.md 含训练、评测与改写,329de2020aaa2570c297cb08954009824ad9b7539f5c418e2c242e3a2e562a48
-tests/verify.cjs,南站 · 浮台邮差，AI 辅助,独立程序与场景实现,1.0,SOURCES.md 含训练、评测与改写,0c25cd22885e2be3f83a07fd2b5a6d8e0dbd0cf650dd0a6fad4d1727ce8f8c6f
+tests/verify.cjs,南站 · 浮台邮差，AI 辅助,独立程序与场景实现,1.0,SOURCES.md 含训练、评测与改写,d82407e68ad314820911c17d75c4ec68fdb7f786629f1b08ab5c8973161addb1

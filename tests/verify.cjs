@@ -9,7 +9,8 @@ const srv=cp.spawn('python',['-m','http.server','8173','--bind','127.0.0.1','--d
  const ctx=await b.newContext({viewport:{width:1280,height:860},deviceScaleFactor:1}),errors=[];
  await ctx.route('**/*',r=>r.request().url().startsWith(base)?r.continue():(errors.push(r.request().url()),r.abort()));
  const p=await ctx.newPage();p.on('pageerror',e=>errors.push(e.message));p.on('console',m=>{if(m.type()==='error')errors.push(m.text())});
- p.on('response',r=>{if(!r.ok())errors.push(r.url())});
+ p.on('response',r=>{if(!r.ok()&&r.status()!==304)errors.push(r.status()+' '+r.url())});
+ p.on('requestfailed',r=>errors.push(r.failure().errorText+' '+r.url()));
  await p.goto(base+'tests/');
  for(const [name,target,bad] of [['reference','reference',false],['negative','reference',true],['starter','starter',false]]){
   const r=await p.evaluate(([t,v])=>run(t,v),[target,bad]);
