@@ -1,0 +1,58 @@
+{
+  "events": [
+    [
+      32,
+      204
+    ],
+    [
+      81,
+      400
+    ],
+    [
+      169,
+      752
+    ],
+    [
+      231,
+      1011
+    ],
+    [
+      305,
+      1307
+    ],
+    [
+      382,
+      1615
+    ]
+  ],
+  "state": {
+    "route": 1,
+    "lesson": false,
+    "phase": "won",
+    "frame": 454,
+    "lives": 3,
+    "jumps": 6,
+    "flag": true,
+    "mail": true,
+    "seals": [
+      true,
+      true
+    ],
+    "opens": 1,
+    "falls": 0,
+    "tip": "",
+    "error": "",
+    "flash": 0,
+    "x": 1907,
+    "y": 360,
+    "vx": 4,
+    "vy": 0,
+    "floor": 6,
+    "grace": 6,
+    "face": 1,
+    "best": [
+      null,
+      454
+    ]
+  }
+}

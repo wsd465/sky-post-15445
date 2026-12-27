@@ -1,0 +1,8 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>浮台邮差 / 南站航空邮局</title><link rel="icon" href="data:,"><link rel="stylesheet" href="air.css">
+<body><main><header><div class="logo"><i>✉</i><div><small>SOUTH STATION　/　AIR MAIL</small><h1>浮台邮差</h1></div></div><nav><button data-c="lesson">练习</button><button data-c="calm">普通线</button><button data-c="rush">邮戳快线</button></nav><div><button id="pause" data-c="pause">暂停 P</button> <button data-c="restart">重开 R</button> <button id="audio">声音 关</button></div></header>
+<section class="frame"><div class="hud"><b id="life"></b><span id="parcel"></span><span id="stamps"></span><div class="path"><i id="progress"></i></div><strong id="time"></strong></div>
+<div class="world"><canvas width="1000" height="480" id="gameCanvas"></canvas><div id="banner" hidden></div><div id="toast"></div></div>
+<div class="bar"><b id="task"></b><span id="message" role="status"></span></div></section>
+<footer><div><kbd>←</kbd> <kbd>→</kbd> 移动和空中修正　 <kbd>空格</kbd> 跳跃　 <kbd>P</kbd> 暂停</div><div id="best"></div></footer>
+<details><summary>投递手册</summary><p>选好线路再出发。踩上信封位置取信，在终点红色邮局交件。快线还需踩到两个高台邮戳。穿过高台底部不会着陆。金旗是复活点，丢失三颗心本局结束。旗点保留已取物品。重新开始后再换线。每条线路只保存本页最短通关时间，练习不计纪录。</p></details></main>
+<script src="../engine/CCBoot.js"></script><script src="level.js"></script><script src="rules.js"></script><script src="pen.js"></script><script src="art.js"></script><script src="game.js"></script></body></html>

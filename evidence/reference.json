@@ -1,0 +1,976 @@
+{
+  "target": "reference",
+  "bad": false,
+  "checks": [
+    {
+      "id": "engine",
+      "actual": true,
+      "expected": true,
+      "ok": true
+    },
+    {
+      "id": "R4.first",
+      "actual": true,
+      "expected": true,
+      "ok": true
+    },
+    {
+      "id": "R4.reset",
+      "actual": {
+        "route": 0,
+        "lesson": false,
+        "phase": "ready",
+        "frame": 0,
+        "lives": 3,
+        "jumps": 0,
+        "flag": false,
+        "mail": false,
+        "seals": [
+          false,
+          false
+        ],
+        "opens": 0,
+        "falls": 0,
+        "tip": "",
+        "error": "",
+        "flash": 0,
+        "x": 80,
+        "y": 374,
+        "vx": 0,
+        "vy": 0,
+        "floor": 0,
+        "grace": 6,
+        "face": 1,
+        "best": [
+          null,
+          null
+        ]
+      },
+      "expected": {
+        "route": 0,
+        "lesson": false,
+        "phase": "ready",
+        "frame": 0,
+        "lives": 3,
+        "jumps": 0,
+        "flag": false,
+        "mail": false,
+        "seals": [
+          false,
+          false
+        ],
+        "opens": 0,
+        "falls": 0,
+        "tip": "",
+        "error": "",
+        "flash": 0,
+        "x": 80,
+        "y": 374,
+        "vx": 0,
+        "vy": 0,
+        "floor": 0,
+        "grace": 6,
+        "face": 1,
+        "best": [
+          null,
+          null
+        ]
+      },
+      "ok": true
+    },
+    {
+      "id": "R2.down",
+      "actual": true,
+      "expected": true,
+      "ok": true
+    },
+    {
+      "id": "R2.up",
+      "actual": false,
+      "expected": false,
+      "ok": true
+    },
+    {
+      "id": "R2.equal",
+      "actual": false,
+      "expected": false,
+      "ok": true
+    },
+    {
+      "id": "R2.edge",
+      "actual": true,
+      "expected": true,
+      "ok": true
+    },
+    {
+      "id": "R6.grace",
+      "actual": [
+        [
+          6,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "expected": [
+        [
+          6,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "id": "R6.lastGrace",
+      "actual": 1,
+      "expected": 1,
+      "ok": true
+    },
+    {
+      "id": "R6.expired",
+      "actual": 0,
+      "expected": 0,
+      "ok": true
+    },
+    {
+      "id": "R5.pause",
+      "actual": [
+        "paused",
+        true
+      ],
+      "expected": [
+        "paused",
+        true
+      ],
+      "ok": true
+    },
+    {
+      "id": "R5.resume",
+      "actual": [
+        13,
+        1
+      ],
+      "expected": [
+        13,
+        1
+      ],
+      "ok": true
+    },
+    {
+      "id": "R6.spawn",
+      "actual": [
+        [
+          true,
+          3,
+          4,
+          12.5
+        ],
+        [
+          true,
+          2,
+          0,
+          0
+        ],
+        [
+          true,
+          2,
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          true,
+          3,
+          4,
+          12.5
+        ],
+        [
+          true,
+          2,
+          0,
+          0
+        ],
+        [
+          true,
+          2,
+          0,
+          0
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "id": "R5.lost",
+      "actual": [
+        "lost",
+        0,
+        3
+      ],
+      "expected": [
+        "lost",
+        0,
+        3
+      ],
+      "ok": true
+    },
+    {
+      "id": "R5.freezeLost",
+      "actual": {
+        "route": 0,
+        "lesson": false,
+        "phase": "lost",
+        "frame": 319,
+        "lives": 0,
+        "jumps": 2,
+        "flag": true,
+        "mail": true,
+        "seals": [
+          false,
+          false
+        ],
+        "opens": 0,
+        "falls": 3,
+        "tip": "掉落扣一颗心，已返回旗点",
+        "error": "",
+        "flash": 49,
+        "x": 904,
+        "y": 539.5,
+        "vx": 4,
+        "vy": 13,
+        "floor": -1,
+        "grace": 0,
+        "face": 1,
+        "best": [
+          null,
+          null
+        ]
+      },
+      "expected": {
+        "route": 0,
+        "lesson": false,
+        "phase": "lost",
+        "frame": 319,
+        "lives": 0,
+        "jumps": 2,
+        "flag": true,
+        "mail": true,
+        "seals": [
+          false,
+          false
+        ],
+        "opens": 0,
+        "falls": 3,
+        "tip": "掉落扣一颗心，已返回旗点",
+        "error": "",
+        "flash": 49,
+        "x": 904,
+        "y": 539.5,
+        "vx": 4,
+        "vy": 13,
+        "floor": -1,
+        "grace": 0,
+        "face": 1,
+        "best": [
+          null,
+          null
+        ]
+      },
+      "ok": true
+    },
+    {
+      "id": "R5.restart",
+      "actual": {
+        "route": 0,
+        "lesson": false,
+        "phase": "ready",
+        "frame": 0,
+        "lives": 3,
+        "jumps": 0,
+        "flag": false,
+        "mail": false,
+        "seals": [
+          false,
+          false
+        ],
+        "opens": 0,
+        "falls": 0,
+        "tip": "",
+        "error": "",
+        "flash": 0,
+        "x": 80,
+        "y": 374,
+        "vx": 0,
+        "vy": 0,
+        "floor": 0,
+        "grace": 6,
+        "face": 1,
+        "best": [
+          null,
+          null
+        ]
+      },
+      "expected": {
+        "route": 0,
+        "lesson": false,
+        "phase": "ready",
+        "frame": 0,
+        "lives": 3,
+        "jumps": 0,
+        "flag": false,
+        "mail": false,
+        "seals": [
+          false,
+          false
+        ],
+        "opens": 0,
+        "falls": 0,
+        "tip": "",
+        "error": "",
+        "flash": 0,
+        "x": 80,
+        "y": 374,
+        "vx": 0,
+        "vy": 0,
+        "floor": 0,
+        "grace": 6,
+        "face": 1,
+        "best": [
+          null,
+          null
+        ]
+      },
+      "ok": true
+    },
+    {
+      "id": "R1.empty",
+      "actual": [
+        false,
+        0,
+        1904
+      ],
+      "expected": [
+        false,
+        0,
+        1904
+      ],
+      "ok": true
+    },
+    {
+      "id": "R3.missing",
+      "actual": [
+        true,
+        0,
+        "play"
+      ],
+      "expected": [
+        true,
+        0,
+        "play"
+      ],
+      "ok": true
+    },
+    {
+      "id": "R1.delivery",
+      "actual": [
+        "won",
+        1,
+        true,
+        453
+      ],
+      "expected": [
+        "won",
+        1,
+        true,
+        453
+      ],
+      "ok": true
+    },
+    {
+      "id": "R3.isolated",
+      "actual": [
+        453,
+        null
+      ],
+      "expected": [
+        453,
+        null
+      ],
+      "ok": true
+    },
+    {
+      "id": "R5.freezeWin",
+      "actual": {
+        "route": 0,
+        "lesson": false,
+        "phase": "won",
+        "frame": 453,
+        "lives": 3,
+        "jumps": 6,
+        "flag": true,
+        "mail": true,
+        "seals": [
+          false,
+          false
+        ],
+        "opens": 1,
+        "falls": 0,
+        "tip": "",
+        "error": "",
+        "flash": 0,
+        "x": 1905,
+        "y": 360,
+        "vx": 4,
+        "vy": 0,
+        "floor": 6,
+        "grace": 6,
+        "face": 1,
+        "best": [
+          453,
+          null
+        ]
+      },
+      "expected": {
+        "route": 0,
+        "lesson": false,
+        "phase": "won",
+        "frame": 453,
+        "lives": 3,
+        "jumps": 6,
+        "flag": true,
+        "mail": true,
+        "seals": [
+          false,
+          false
+        ],
+        "opens": 1,
+        "falls": 0,
+        "tip": "",
+        "error": "",
+        "flash": 0,
+        "x": 1905,
+        "y": 360,
+        "vx": 4,
+        "vy": 0,
+        "floor": 6,
+        "grace": 6,
+        "face": 1,
+        "best": [
+          453,
+          null
+        ]
+      },
+      "ok": true
+    },
+    {
+      "id": "R1.crossing",
+      "actual": [
+        -1,
+        [
+          229,
+          7,
+          0
+        ]
+      ],
+      "expected": [
+        -1,
+        [
+          229,
+          7,
+          0
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "id": "R3.rush",
+      "actual": [
+        [
+          true,
+          true
+        ],
+        "won",
+        [
+          453,
+          454
+        ]
+      ],
+      "expected": [
+        [
+          true,
+          true
+        ],
+        "won",
+        [
+          453,
+          454
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "id": "R4.practice",
+      "actual": [
+        453,
+        454
+      ],
+      "expected": [
+        453,
+        454
+      ],
+      "ok": true
+    },
+    {
+      "id": "R3.lock",
+      "actual": 0,
+      "expected": 0,
+      "ok": true
+    }
+  ],
+  "record": {
+    "routes": {
+      "calm": [
+        32,
+        97,
+        169,
+        238,
+        304,
+        381
+      ],
+      "rush": [
+        32,
+        81,
+        169,
+        231,
+        305,
+        382
+      ],
+      "empty": [
+        22,
+        70,
+        169,
+        238,
+        304,
+        381
+      ],
+      "loss": [
+        32,
+        97
+      ]
+    },
+    "skip": {
+      "route": 0,
+      "lesson": false,
+      "phase": "ready",
+      "frame": 0,
+      "lives": 3,
+      "jumps": 0,
+      "flag": false,
+      "mail": false,
+      "seals": [
+        false,
+        false
+      ],
+      "opens": 0,
+      "falls": 0,
+      "tip": "",
+      "error": "",
+      "flash": 0,
+      "x": 80,
+      "y": 374,
+      "vx": 0,
+      "vy": 0,
+      "floor": 0,
+      "grace": 6,
+      "face": 1,
+      "best": [
+        null,
+        null
+      ]
+    },
+    "mistake": {
+      "route": 0,
+      "lesson": true,
+      "phase": "play",
+      "frame": 2,
+      "lives": 3,
+      "jumps": 1,
+      "flag": false,
+      "mail": false,
+      "seals": [
+        false,
+        false
+      ],
+      "opens": 0,
+      "falls": 0,
+      "tip": "空中不能再跳，请先落地",
+      "error": "空中不能再跳，请先落地",
+      "flash": 105,
+      "x": 88,
+      "y": 351.5,
+      "vx": 4,
+      "vy": -11,
+      "floor": -1,
+      "grace": 0,
+      "face": 1,
+      "best": [
+        null,
+        null
+      ]
+    },
+    "after": {
+      "route": 0,
+      "lesson": false,
+      "phase": "ready",
+      "frame": 0,
+      "lives": 3,
+      "jumps": 0,
+      "flag": false,
+      "mail": false,
+      "seals": [
+        false,
+        false
+      ],
+      "opens": 0,
+      "falls": 0,
+      "tip": "",
+      "error": "",
+      "flash": 0,
+      "x": 80,
+      "y": 374,
+      "vx": 0,
+      "vy": 0,
+      "floor": 0,
+      "grace": 6,
+      "face": 1,
+      "best": [
+        null,
+        null
+      ]
+    },
+    "grace": [
+      {
+        "route": 0,
+        "lesson": false,
+        "phase": "play",
+        "frame": 43,
+        "lives": 3,
+        "jumps": 0,
+        "flag": false,
+        "mail": false,
+        "seals": [
+          false,
+          false
+        ],
+        "opens": 0,
+        "falls": 0,
+        "tip": "",
+        "error": "",
+        "flash": 0,
+        "x": 252,
+        "y": 374.5,
+        "vx": 4,
+        "vy": 0.5,
+        "floor": -1,
+        "grace": 6,
+        "face": 1,
+        "best": [
+          null,
+          null
+        ]
+      },
+      {
+        "route": 0,
+        "lesson": false,
+        "phase": "play",
+        "frame": 44,
+        "lives": 3,
+        "jumps": 1,
+        "flag": false,
+        "mail": false,
+        "seals": [
+          false,
+          false
+        ],
+        "opens": 0,
+        "falls": 0,
+        "tip": "",
+        "error": "",
+        "flash": 0,
+        "x": 256,
+        "y": 363,
+        "vx": 4,
+        "vy": -11.5,
+        "floor": -1,
+        "grace": 0,
+        "face": 1,
+        "best": [
+          null,
+          null
+        ]
+      },
+      {
+        "route": 0,
+        "lesson": false,
+        "phase": "play",
+        "frame": 45,
+        "lives": 3,
+        "jumps": 1,
+        "flag": false,
+        "mail": false,
+        "seals": [
+          false,
+          false
+        ],
+        "opens": 0,
+        "falls": 0,
+        "tip": "空中不能再跳，请先落地",
+        "error": "",
+        "flash": 105,
+        "x": 260,
+        "y": 352,
+        "vx": 4,
+        "vy": -11,
+        "floor": -1,
+        "grace": 0,
+        "face": 1,
+        "best": [
+          null,
+          null
+        ]
+      }
+    ],
+    "respawn": [
+      {
+        "route": 0,
+        "lesson": false,
+        "phase": "play",
+        "frame": 205,
+        "lives": 3,
+        "jumps": 2,
+        "flag": true,
+        "mail": true,
+        "seals": [
+          false,
+          false
+        ],
+        "opens": 0,
+        "falls": 0,
+        "tip": "",
+        "error": "",
+        "flash": 0,
+        "x": 900,
+        "y": 526.5,
+        "vx": 4,
+        "vy": 12.5,
+        "floor": -1,
+        "grace": 0,
+        "face": 1,
+        "best": [
+          null,
+          null
+        ]
+      },
+      {
+        "route": 0,
+        "lesson": false,
+        "phase": "play",
+        "frame": 206,
+        "lives": 2,
+        "jumps": 2,
+        "flag": true,
+        "mail": true,
+        "seals": [
+          false,
+          false
+        ],
+        "opens": 0,
+        "falls": 1,
+        "tip": "掉落扣一颗心，已返回旗点",
+        "error": "",
+        "flash": 105,
+        "x": 680,
+        "y": 364,
+        "vx": 0,
+        "vy": 0,
+        "floor": 2,
+        "grace": 6,
+        "face": 1,
+        "best": [
+          null,
+          null
+        ]
+      },
+      {
+        "route": 0,
+        "lesson": false,
+        "phase": "play",
+        "frame": 207,
+        "lives": 2,
+        "jumps": 2,
+        "flag": true,
+        "mail": true,
+        "seals": [
+          false,
+          false
+        ],
+        "opens": 0,
+        "falls": 1,
+        "tip": "掉落扣一颗心，已返回旗点",
+        "error": "",
+        "flash": 104,
+        "x": 680,
+        "y": 364,
+        "vx": 0,
+        "vy": 0,
+        "floor": 2,
+        "grace": 6,
+        "face": 1,
+        "best": [
+          null,
+          null
+        ]
+      }
+    ],
+    "lost": {
+      "route": 0,
+      "lesson": false,
+      "phase": "lost",
+      "frame": 319,
+      "lives": 0,
+      "jumps": 2,
+      "flag": true,
+      "mail": true,
+      "seals": [
+        false,
+        false
+      ],
+      "opens": 0,
+      "falls": 3,
+      "tip": "掉落扣一颗心，已返回旗点",
+      "error": "",
+      "flash": 49,
+      "x": 904,
+      "y": 539.5,
+      "vx": 4,
+      "vy": 13,
+      "floor": -1,
+      "grace": 0,
+      "face": 1,
+      "best": [
+        null,
+        null
+      ]
+    },
+    "empty": {
+      "route": 0,
+      "lesson": false,
+      "phase": "play",
+      "frame": 465,
+      "lives": 3,
+      "jumps": 6,
+      "flag": true,
+      "mail": false,
+      "seals": [
+        true,
+        false
+      ],
+      "opens": 0,
+      "falls": 0,
+      "tip": "邮袋是空的，请返回信封处",
+      "error": "",
+      "flash": 105,
+      "x": 1904,
+      "y": 360,
+      "vx": 4,
+      "vy": 0,
+      "floor": 6,
+      "grace": 6,
+      "face": 1,
+      "best": [
+        null,
+        null
+      ]
+    },
+    "calm": {
+      "route": 0,
+      "lesson": false,
+      "phase": "won",
+      "frame": 453,
+      "lives": 3,
+      "jumps": 6,
+      "flag": true,
+      "mail": true,
+      "seals": [
+        false,
+        false
+      ],
+      "opens": 1,
+      "falls": 0,
+      "tip": "",
+      "error": "",
+      "flash": 0,
+      "x": 1905,
+      "y": 360,
+      "vx": 4,
+      "vy": 0,
+      "floor": 6,
+      "grace": 6,
+      "face": 1,
+      "best": [
+        453,
+        null
+      ]
+    },
+    "rush": {
+      "route": 1,
+      "lesson": false,
+      "phase": "won",
+      "frame": 454,
+      "lives": 3,
+      "jumps": 6,
+      "flag": true,
+      "mail": true,
+      "seals": [
+        true,
+        true
+      ],
+      "opens": 1,
+      "falls": 0,
+      "tip": "",
+      "error": "",
+      "flash": 0,
+      "x": 1907,
+      "y": 360,
+      "vx": 4,
+      "vy": 0,
+      "floor": 6,
+      "grace": 6,
+      "face": 1,
+      "best": [
+        453,
+        454
+      ]
+    },
+    "upward": [
+      232,
+      226.5,
+      -1,
+      484
+    ]
+  }
+}

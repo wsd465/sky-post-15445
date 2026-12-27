@@ -1,0 +1,186 @@
+{
+  "grace": [
+    {
+      "route": 0,
+      "lesson": false,
+      "phase": "play",
+      "frame": 43,
+      "lives": 3,
+      "jumps": 0,
+      "flag": false,
+      "mail": false,
+      "seals": [
+        false,
+        false
+      ],
+      "opens": 0,
+      "falls": 0,
+      "tip": "",
+      "error": "",
+      "flash": 0,
+      "x": 252,
+      "y": 374.5,
+      "vx": 4,
+      "vy": 0.5,
+      "floor": -1,
+      "grace": 6,
+      "face": 1,
+      "best": [
+        null,
+        null
+      ]
+    },
+    {
+      "route": 0,
+      "lesson": false,
+      "phase": "play",
+      "frame": 44,
+      "lives": 3,
+      "jumps": 1,
+      "flag": false,
+      "mail": false,
+      "seals": [
+        false,
+        false
+      ],
+      "opens": 0,
+      "falls": 0,
+      "tip": "",
+      "error": "",
+      "flash": 0,
+      "x": 256,
+      "y": 363,
+      "vx": 4,
+      "vy": -11.5,
+      "floor": -1,
+      "grace": 0,
+      "face": 1,
+      "best": [
+        null,
+        null
+      ]
+    },
+    {
+      "route": 0,
+      "lesson": false,
+      "phase": "play",
+      "frame": 45,
+      "lives": 3,
+      "jumps": 1,
+      "flag": false,
+      "mail": false,
+      "seals": [
+        false,
+        false
+      ],
+      "opens": 0,
+      "falls": 0,
+      "tip": "空中不能再跳，请先落地",
+      "error": "",
+      "flash": 105,
+      "x": 260,
+      "y": 352,
+      "vx": 4,
+      "vy": -11,
+      "floor": -1,
+      "grace": 0,
+      "face": 1,
+      "best": [
+        null,
+        null
+      ]
+    }
+  ],
+  "respawn": [
+    {
+      "route": 0,
+      "lesson": false,
+      "phase": "play",
+      "frame": 205,
+      "lives": 3,
+      "jumps": 2,
+      "flag": true,
+      "mail": true,
+      "seals": [
+        false,
+        false
+      ],
+      "opens": 0,
+      "falls": 0,
+      "tip": "",
+      "error": "",
+      "flash": 0,
+      "x": 900,
+      "y": 526.5,
+      "vx": 4,
+      "vy": 12.5,
+      "floor": -1,
+      "grace": 0,
+      "face": 1,
+      "best": [
+        null,
+        null
+      ]
+    },
+    {
+      "route": 0,
+      "lesson": false,
+      "phase": "play",
+      "frame": 206,
+      "lives": 2,
+      "jumps": 2,
+      "flag": true,
+      "mail": true,
+      "seals": [
+        false,
+        false
+      ],
+      "opens": 0,
+      "falls": 1,
+      "tip": "掉落扣一颗心，已返回旗点",
+      "error": "",
+      "flash": 105,
+      "x": 680,
+      "y": 364,
+      "vx": 0,
+      "vy": 0,
+      "floor": 2,
+      "grace": 6,
+      "face": 1,
+      "best": [
+        null,
+        null
+      ]
+    },
+    {
+      "route": 0,
+      "lesson": false,
+      "phase": "play",
+      "frame": 207,
+      "lives": 2,
+      "jumps": 2,
+      "flag": true,
+      "mail": true,
+      "seals": [
+        false,
+        false
+      ],
+      "opens": 0,
+      "falls": 1,
+      "tip": "掉落扣一颗心，已返回旗点",
+      "error": "",
+      "flash": 104,
+      "x": 680,
+      "y": 364,
+      "vx": 0,
+      "vy": 0,
+      "floor": 2,
+      "grace": 6,
+      "face": 1,
+      "best": [
+        null,
+        null
+      ]
+    }
+  ]
+}

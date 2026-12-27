@@ -1,0 +1,11 @@
+﻿编号,操作,得 1 分的条件,实测,证据,得分
+R1.empty,跳过信封到终点,空手不能开门,x=1904，开门 0 次,evidence/reference.json,1
+R1.delivery,普通线取信送达并追加输入,一次开门，计时停止,453 帧，开门 1 次,evidence/reference.json,1
+R2.down,台面 100，94→106 与反向,向下落地，向上不吸附,true、false,evidence/reference.json,1
+R1.crossing,从高台下方起跳再回落,向上越过，下降站稳,x=484 时 232→226.5，随后 y=229,evidence/reference.json,1
+R3.isolated,先过普通线，再在快线漏章,普通成绩独立，漏章不开门,453 帧，快线未通过,evidence/reference.json,1
+R3.rush,切快线取信并集两枚章,快线通关，普通最佳保留,453 / 454 帧,evidence/reference.json,1
+R4.reset,教学腾空重复跳再重开,首次说明原因，重开初态相同,误跳有提示，初态一致,evidence/notes.md,1
+R5.lost,暂停、恢复、落空三次、重开两次,不偷跑，耗尽生命冻结，重开一致,暂停未变，0 心失败，恢复 3 心,evidence/reference.json,1
+R6.grace,离台后连按两次，再查第六与第七步,只起跳一次，宽限为 6 步,跳数 0→1→1，第六步可跳，第七步无效,evidence/reference.json,1
+R6.spawn,取旗后掉落，查复活前后速度,复活帧速度为零，生命减一,"速度 (4,12.5)→(0,0)，剩 2 心",evidence/boundary.json,1

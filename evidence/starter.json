@@ -1,0 +1,971 @@
+{
+  "target": "starter",
+  "bad": false,
+  "checks": [
+    {
+      "id": "engine",
+      "actual": true,
+      "expected": true,
+      "ok": true
+    },
+    {
+      "id": "R4.first",
+      "actual": false,
+      "expected": true,
+      "ok": false
+    },
+    {
+      "id": "R4.reset",
+      "actual": {
+        "route": 0,
+        "lesson": true,
+        "phase": "ready",
+        "frame": 0,
+        "lives": 3,
+        "jumps": 0,
+        "flag": false,
+        "mail": false,
+        "seals": [
+          false,
+          false
+        ],
+        "opens": 0,
+        "falls": 0,
+        "tip": "",
+        "error": "",
+        "flash": 0,
+        "best": [
+          null,
+          null
+        ],
+        "x": 80,
+        "y": 374,
+        "vx": 0,
+        "vy": 0,
+        "floor": 0,
+        "face": 1,
+        "grace": 0
+      },
+      "expected": {
+        "route": 0,
+        "lesson": true,
+        "phase": "ready",
+        "frame": 0,
+        "lives": 3,
+        "jumps": 0,
+        "flag": false,
+        "mail": false,
+        "seals": [
+          false,
+          false
+        ],
+        "opens": 0,
+        "falls": 0,
+        "tip": "",
+        "error": "",
+        "flash": 0,
+        "best": [
+          null,
+          null
+        ],
+        "x": 80,
+        "y": 374,
+        "vx": 0,
+        "vy": 0,
+        "floor": 0,
+        "face": 1,
+        "grace": 0
+      },
+      "ok": true
+    },
+    {
+      "id": "R2.down",
+      "actual": false,
+      "expected": true,
+      "ok": false
+    },
+    {
+      "id": "R2.up",
+      "actual": false,
+      "expected": false,
+      "ok": true
+    },
+    {
+      "id": "R2.equal",
+      "actual": false,
+      "expected": false,
+      "ok": true
+    },
+    {
+      "id": "R2.edge",
+      "actual": false,
+      "expected": true,
+      "ok": false
+    },
+    {
+      "id": "R6.grace",
+      "actual": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "expected": [
+        [
+          6,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "id": "R6.lastGrace",
+      "actual": 1,
+      "expected": 1,
+      "ok": true
+    },
+    {
+      "id": "R6.expired",
+      "actual": 1,
+      "expected": 0,
+      "ok": false
+    },
+    {
+      "id": "R5.pause",
+      "actual": [
+        "play",
+        false
+      ],
+      "expected": [
+        "paused",
+        true
+      ],
+      "ok": false
+    },
+    {
+      "id": "R5.resume",
+      "actual": [
+        34,
+        1
+      ],
+      "expected": [
+        13,
+        1
+      ],
+      "ok": false
+    },
+    {
+      "id": "R6.spawn",
+      "actual": [
+        [
+          false,
+          3,
+          4,
+          0
+        ],
+        [
+          false,
+          3,
+          4,
+          0
+        ],
+        [
+          false,
+          3,
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          true,
+          3,
+          4,
+          12.5
+        ],
+        [
+          true,
+          2,
+          0,
+          0
+        ],
+        [
+          true,
+          2,
+          0,
+          0
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "id": "R5.lost",
+      "actual": [
+        "play",
+        3,
+        0
+      ],
+      "expected": [
+        "lost",
+        0,
+        3
+      ],
+      "ok": false
+    },
+    {
+      "id": "R5.freezeLost",
+      "actual": {
+        "route": 0,
+        "lesson": true,
+        "phase": "play",
+        "frame": 320,
+        "lives": 3,
+        "jumps": 3,
+        "flag": false,
+        "mail": false,
+        "seals": [
+          false,
+          false
+        ],
+        "opens": 0,
+        "falls": 0,
+        "tip": "",
+        "error": "",
+        "flash": 0,
+        "best": [
+          null,
+          null
+        ],
+        "x": 246,
+        "y": 362.5,
+        "vx": 4,
+        "vy": -11.5,
+        "floor": 0,
+        "face": 1,
+        "grace": 0
+      },
+      "expected": {
+        "route": 0,
+        "lesson": true,
+        "phase": "play",
+        "frame": 319,
+        "lives": 3,
+        "jumps": 2,
+        "flag": false,
+        "mail": false,
+        "seals": [
+          false,
+          false
+        ],
+        "opens": 0,
+        "falls": 0,
+        "tip": "",
+        "error": "",
+        "flash": 0,
+        "best": [
+          null,
+          null
+        ],
+        "x": 246,
+        "y": 374,
+        "vx": 4,
+        "vy": 0,
+        "floor": 0,
+        "face": 1,
+        "grace": 0
+      },
+      "ok": false
+    },
+    {
+      "id": "R5.restart",
+      "actual": {
+        "route": 0,
+        "lesson": true,
+        "phase": "ready",
+        "frame": 0,
+        "lives": 3,
+        "jumps": 0,
+        "flag": false,
+        "mail": false,
+        "seals": [
+          false,
+          false
+        ],
+        "opens": 0,
+        "falls": 0,
+        "tip": "",
+        "error": "",
+        "flash": 0,
+        "best": [
+          null,
+          null
+        ],
+        "x": 80,
+        "y": 374,
+        "vx": 0,
+        "vy": 0,
+        "floor": 0,
+        "face": 1,
+        "grace": 0
+      },
+      "expected": {
+        "route": 0,
+        "lesson": true,
+        "phase": "ready",
+        "frame": 0,
+        "lives": 3,
+        "jumps": 0,
+        "flag": false,
+        "mail": false,
+        "seals": [
+          false,
+          false
+        ],
+        "opens": 0,
+        "falls": 0,
+        "tip": "",
+        "error": "",
+        "flash": 0,
+        "best": [
+          null,
+          null
+        ],
+        "x": 80,
+        "y": 374,
+        "vx": 0,
+        "vy": 0,
+        "floor": 0,
+        "face": 1,
+        "grace": 0
+      },
+      "ok": true
+    },
+    {
+      "id": "R1.empty",
+      "actual": [
+        false,
+        0,
+        246
+      ],
+      "expected": [
+        false,
+        0,
+        1904
+      ],
+      "ok": false
+    },
+    {
+      "id": "R3.missing",
+      "actual": [
+        false,
+        0,
+        "play"
+      ],
+      "expected": [
+        true,
+        0,
+        "play"
+      ],
+      "ok": false
+    },
+    {
+      "id": "R1.delivery",
+      "actual": [
+        "play",
+        0,
+        false,
+        460
+      ],
+      "expected": [
+        "won",
+        1,
+        true,
+        453
+      ],
+      "ok": false
+    },
+    {
+      "id": "R3.isolated",
+      "actual": [
+        null,
+        null
+      ],
+      "expected": [
+        453,
+        null
+      ],
+      "ok": false
+    },
+    {
+      "id": "R5.freezeWin",
+      "actual": {
+        "route": 0,
+        "lesson": true,
+        "phase": "play",
+        "frame": 505,
+        "lives": 3,
+        "jumps": 7,
+        "flag": false,
+        "mail": false,
+        "seals": [
+          false,
+          false
+        ],
+        "opens": 0,
+        "falls": 0,
+        "tip": "",
+        "error": "",
+        "flash": 0,
+        "best": [
+          null,
+          null
+        ],
+        "x": 246,
+        "y": 321.5,
+        "vx": 4,
+        "vy": 9,
+        "floor": 0,
+        "face": 1,
+        "grace": 0
+      },
+      "expected": {
+        "route": 0,
+        "lesson": true,
+        "phase": "play",
+        "frame": 460,
+        "lives": 3,
+        "jumps": 6,
+        "flag": false,
+        "mail": false,
+        "seals": [
+          false,
+          false
+        ],
+        "opens": 0,
+        "falls": 0,
+        "tip": "",
+        "error": "",
+        "flash": 0,
+        "best": [
+          null,
+          null
+        ],
+        "x": 246,
+        "y": 374,
+        "vx": 4,
+        "vy": 0,
+        "floor": 0,
+        "face": 1,
+        "grace": 0
+      },
+      "ok": false
+    },
+    {
+      "id": "R1.crossing",
+      "actual": [
+        null,
+        [
+          269,
+          0,
+          5.5
+        ]
+      ],
+      "expected": [
+        -1,
+        [
+          229,
+          7,
+          0
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "id": "R3.rush",
+      "actual": [
+        [
+          false,
+          false
+        ],
+        "play",
+        [
+          null,
+          null
+        ]
+      ],
+      "expected": [
+        [
+          true,
+          true
+        ],
+        "won",
+        [
+          453,
+          454
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "id": "R4.practice",
+      "actual": [
+        null,
+        null
+      ],
+      "expected": [
+        453,
+        454
+      ],
+      "ok": false
+    },
+    {
+      "id": "R3.lock",
+      "actual": 0,
+      "expected": 0,
+      "ok": true
+    }
+  ],
+  "record": {
+    "routes": {
+      "calm": [
+        32,
+        97,
+        169,
+        238,
+        304,
+        381
+      ],
+      "rush": [
+        32,
+        81,
+        169,
+        231,
+        305,
+        382
+      ],
+      "empty": [
+        22,
+        70,
+        169,
+        238,
+        304,
+        381
+      ],
+      "loss": [
+        32,
+        97
+      ]
+    },
+    "skip": {
+      "route": 0,
+      "lesson": true,
+      "phase": "ready",
+      "frame": 0,
+      "lives": 3,
+      "jumps": 0,
+      "flag": false,
+      "mail": false,
+      "seals": [
+        false,
+        false
+      ],
+      "opens": 0,
+      "falls": 0,
+      "tip": "",
+      "error": "",
+      "flash": 0,
+      "best": [
+        null,
+        null
+      ],
+      "x": 80,
+      "y": 374,
+      "vx": 0,
+      "vy": 0,
+      "floor": 0,
+      "face": 1,
+      "grace": 0
+    },
+    "mistake": {
+      "route": 0,
+      "lesson": true,
+      "phase": "play",
+      "frame": 2,
+      "lives": 3,
+      "jumps": 1,
+      "flag": false,
+      "mail": false,
+      "seals": [
+        false,
+        false
+      ],
+      "opens": 0,
+      "falls": 0,
+      "tip": "",
+      "error": "",
+      "flash": 0,
+      "best": [
+        null,
+        null
+      ],
+      "x": 88,
+      "y": 351.5,
+      "vx": 4,
+      "vy": -11,
+      "floor": 0,
+      "face": 1,
+      "grace": 0
+    },
+    "after": {
+      "route": 0,
+      "lesson": true,
+      "phase": "ready",
+      "frame": 0,
+      "lives": 3,
+      "jumps": 0,
+      "flag": false,
+      "mail": false,
+      "seals": [
+        false,
+        false
+      ],
+      "opens": 0,
+      "falls": 0,
+      "tip": "",
+      "error": "",
+      "flash": 0,
+      "best": [
+        null,
+        null
+      ],
+      "x": 80,
+      "y": 374,
+      "vx": 0,
+      "vy": 0,
+      "floor": 0,
+      "face": 1,
+      "grace": 0
+    },
+    "grace": [
+      {
+        "route": 0,
+        "lesson": true,
+        "phase": "play",
+        "frame": 43,
+        "lives": 3,
+        "jumps": 0,
+        "flag": false,
+        "mail": false,
+        "seals": [
+          false,
+          false
+        ],
+        "opens": 0,
+        "falls": 0,
+        "tip": "",
+        "error": "",
+        "flash": 0,
+        "best": [
+          null,
+          null
+        ],
+        "x": 246,
+        "y": 374,
+        "vx": 4,
+        "vy": 0,
+        "floor": 0,
+        "face": 1,
+        "grace": 0
+      },
+      {
+        "route": 0,
+        "lesson": true,
+        "phase": "play",
+        "frame": 44,
+        "lives": 3,
+        "jumps": 1,
+        "flag": false,
+        "mail": false,
+        "seals": [
+          false,
+          false
+        ],
+        "opens": 0,
+        "falls": 0,
+        "tip": "",
+        "error": "",
+        "flash": 0,
+        "best": [
+          null,
+          null
+        ],
+        "x": 246,
+        "y": 362.5,
+        "vx": 4,
+        "vy": -11.5,
+        "floor": 0,
+        "face": 1,
+        "grace": 0
+      },
+      {
+        "route": 0,
+        "lesson": true,
+        "phase": "play",
+        "frame": 45,
+        "lives": 3,
+        "jumps": 1,
+        "flag": false,
+        "mail": false,
+        "seals": [
+          false,
+          false
+        ],
+        "opens": 0,
+        "falls": 0,
+        "tip": "",
+        "error": "",
+        "flash": 0,
+        "best": [
+          null,
+          null
+        ],
+        "x": 246,
+        "y": 351.5,
+        "vx": 4,
+        "vy": -11,
+        "floor": 0,
+        "face": 1,
+        "grace": 0
+      }
+    ],
+    "respawn": [
+      {
+        "route": 0,
+        "lesson": true,
+        "phase": "play",
+        "frame": 205,
+        "lives": 3,
+        "jumps": 2,
+        "flag": false,
+        "mail": false,
+        "seals": [
+          false,
+          false
+        ],
+        "opens": 0,
+        "falls": 0,
+        "tip": "",
+        "error": "",
+        "flash": 0,
+        "best": [
+          null,
+          null
+        ],
+        "x": 246,
+        "y": 374,
+        "vx": 4,
+        "vy": 0,
+        "floor": 0,
+        "face": 1,
+        "grace": 0
+      },
+      {
+        "route": 0,
+        "lesson": true,
+        "phase": "play",
+        "frame": 206,
+        "lives": 3,
+        "jumps": 2,
+        "flag": false,
+        "mail": false,
+        "seals": [
+          false,
+          false
+        ],
+        "opens": 0,
+        "falls": 0,
+        "tip": "",
+        "error": "",
+        "flash": 0,
+        "best": [
+          null,
+          null
+        ],
+        "x": 246,
+        "y": 374,
+        "vx": 4,
+        "vy": 0,
+        "floor": 0,
+        "face": 1,
+        "grace": 0
+      },
+      {
+        "route": 0,
+        "lesson": true,
+        "phase": "play",
+        "frame": 207,
+        "lives": 3,
+        "jumps": 2,
+        "flag": false,
+        "mail": false,
+        "seals": [
+          false,
+          false
+        ],
+        "opens": 0,
+        "falls": 0,
+        "tip": "",
+        "error": "",
+        "flash": 0,
+        "best": [
+          null,
+          null
+        ],
+        "x": 246,
+        "y": 374,
+        "vx": 0,
+        "vy": 0,
+        "floor": 0,
+        "face": 1,
+        "grace": 0
+      }
+    ],
+    "lost": {
+      "route": 0,
+      "lesson": true,
+      "phase": "play",
+      "frame": 319,
+      "lives": 3,
+      "jumps": 2,
+      "flag": false,
+      "mail": false,
+      "seals": [
+        false,
+        false
+      ],
+      "opens": 0,
+      "falls": 0,
+      "tip": "",
+      "error": "",
+      "flash": 0,
+      "best": [
+        null,
+        null
+      ],
+      "x": 246,
+      "y": 374,
+      "vx": 4,
+      "vy": 0,
+      "floor": 0,
+      "face": 1,
+      "grace": 0
+    },
+    "empty": {
+      "route": 0,
+      "lesson": true,
+      "phase": "play",
+      "frame": 465,
+      "lives": 3,
+      "jumps": 6,
+      "flag": false,
+      "mail": false,
+      "seals": [
+        false,
+        false
+      ],
+      "opens": 0,
+      "falls": 0,
+      "tip": "",
+      "error": "",
+      "flash": 0,
+      "best": [
+        null,
+        null
+      ],
+      "x": 246,
+      "y": 374,
+      "vx": 4,
+      "vy": 0,
+      "floor": 0,
+      "face": 1,
+      "grace": 0
+    },
+    "calm": {
+      "route": 0,
+      "lesson": true,
+      "phase": "play",
+      "frame": 460,
+      "lives": 3,
+      "jumps": 6,
+      "flag": false,
+      "mail": false,
+      "seals": [
+        false,
+        false
+      ],
+      "opens": 0,
+      "falls": 0,
+      "tip": "",
+      "error": "",
+      "flash": 0,
+      "best": [
+        null,
+        null
+      ],
+      "x": 246,
+      "y": 374,
+      "vx": 4,
+      "vy": 0,
+      "floor": 0,
+      "face": 1,
+      "grace": 0
+    },
+    "rush": {
+      "route": 0,
+      "lesson": true,
+      "phase": "play",
+      "frame": 460,
+      "lives": 3,
+      "jumps": 6,
+      "flag": false,
+      "mail": false,
+      "seals": [
+        false,
+        false
+      ],
+      "opens": 0,
+      "falls": 0,
+      "tip": "",
+      "error": "",
+      "flash": 0,
+      "best": [
+        null,
+        null
+      ],
+      "x": 246,
+      "y": 374,
+      "vx": 4,
+      "vy": 0,
+      "floor": 0,
+      "face": 1,
+      "grace": 0
+    },
+    "upward": null
+  }
+}
